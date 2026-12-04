@@ -4,7 +4,7 @@ import java.text.NumberFormat
 import java.util.Locale
 
 object FormatUtils {
-    private val rupiahFormatter = NumberFormat.getCurrencyInstance(Locale("id", "ID")).apply {
+    private val rupiahFormatter = NumberFormat.getCurrencyInstance(Locale.forLanguageTag("id-ID")).apply {
         maximumFractionDigits = 0
     }
 
