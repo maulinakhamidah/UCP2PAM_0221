@@ -20,6 +20,7 @@ Aplikasi mobile Android berbasis **Kotlin + Jetpack Compose (MVVM + Navigation C
    - Default otomatis `http://10.0.2.2:3000/api/v1/` untuk Android Emulator dan `http://127.0.0.1:3000/api/v1/` untuk perangkat fisik (`adb reverse tcp:3000 tcp:3000`), atau dapat diubah langsung melalui dialog **Pengaturan Server API**.
 
 ## Cara Menjalankan
-1. Jalankan backend pada branch `backend` (lihat README di branch `backend`).
-2. Buka folder project `UCP2PAM_0221` (branch `main`) di Android Studio.
-3. Sync Gradle dan jalankan pada Emulator / Perangkat Android.
+1. Nyalakan service **MySQL** (misalnya melalui XAMPP pada port `3306`) dan pastikan database `ternak` tersedia.
+2. Jalankan backend pada branch `backend` (`npm start` pada port `3000`, pastikan port `3000` tidak digunakan aplikasi lain; verifikasi lewat `GET http://127.0.0.1:3000/health`).
+3. Buka folder project `UCP2PAM_0221` (branch `main`) di Android Studio.
+4. Sync Gradle dan jalankan pada Emulator (`10.0.2.2:3000`) atau perangkat Android (`127.0.0.1:3000` via `adb reverse`).
